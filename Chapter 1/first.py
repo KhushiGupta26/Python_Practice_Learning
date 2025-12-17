@@ -1,0 +1,1 @@
+print("Hello World, i will master in python and crack a job with high package.")
